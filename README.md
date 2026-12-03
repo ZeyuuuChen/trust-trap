@@ -1,5 +1,11 @@
 # TRUST / TRAP
 
+<!-- hackathon-info -->
+> **Claude Impact Lab Hackathon, Munich — Track: Trust, but check** · Aug 2026
+>
+> 🔗 Live: https://trust-trap.vercel.app
+<!-- /hackathon-info -->
+
 **How much should you trust AI at work?**
 
 Tinder-style trust calibration game for Claude Community Impact Lab Munich — Track: **Trust, but check**.
